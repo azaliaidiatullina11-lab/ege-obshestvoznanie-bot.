@@ -1,0 +1,1 @@
+# ege-obshestvoznanie-bot.
